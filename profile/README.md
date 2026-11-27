@@ -1,34 +1,29 @@
 <div align="center">
-  <a href="https://geoport.me">
-    <img src="https://raw.githubusercontent.com/GeoPortApp/.github/main/assets/geoport-logo.png" alt="GeoPort Logo" width="136" style="border-radius: 30px;" />
-  </a>
 
-  <h1>GeoPort</h1>
-  <p><strong>Location Simulation Suite for macOS, Windows, Linux &amp; Untethered Standalone iOS</strong></p>
+<img src="https://raw.githubusercontent.com/GeoPortApp/.github/main/assets/geoport-logo.png" alt="GeoPort" width="108" />
 
-  <p>
-    <a href="https://geoport.me"><img src="https://img.shields.io/badge/Website-geoport.me-0ea5e9?style=flat-square&logo=safari&logoColor=white" alt="geoport.me" /></a>
-    <a href="https://github.com/GeoPortApp/GeoPort"><img src="https://img.shields.io/github/stars/GeoPortApp/GeoPort?style=flat-square&color=f59e0b&label=GitHub%20Stars" alt="GitHub Stars" /></a>
-    <a href="https://github.com/GeoPortApp/GeoPort/releases"><img src="https://img.shields.io/github/downloads/GeoPortApp/GeoPort/total?style=flat-square&color=10b981&label=Downloads" alt="Downloads" /></a>
-    <a href="https://discord.gg/genRca55Nb"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-  </p>
+# GeoPort
+
+**Precision iOS Location Simulation — On Your Desk or Untethered in Your Pocket**
+
+[![Website](https://img.shields.io/badge/Website-geoport.me-0A84FF?style=flat-square)](https://geoport.me)
+[![GeoPort for iOS](https://img.shields.io/badge/iOS%20App-geoport.me%2Fios-30D158?style=flat-square&logo=apple&logoColor=white)](https://geoport.me/ios.html)
+[![Setup Guide](https://img.shields.io/badge/Docs-Setup%20Guide-64D2FF?style=flat-square)](https://geoport.me/guide.html)
+[![Support](https://img.shields.io/badge/Support-support%40geoport.me-5E5CE6?style=flat-square)](mailto:support@geoport.me)
+
 </div>
 
 ---
 
-### Ecosystem Overview
+## Repositories
 
-| Edition | Platforms | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **GeoPort Desktop** | **macOS** (Apple Silicon &amp; Intel), **Windows**, **Linux** | Rootless single-binary CoreDevice tunnel &amp; DVT LocationSimulation, Wi-Fi &amp; USB pairing, multi-layer interactive map, GPX route playback, street routing, joystick/D-pad | [Repository &amp; Releases](https://github.com/GeoPortApp/GeoPort) · [geoport.me](https://geoport.me) |
-| **GeoPort Standalone iOS** | **iPhone &amp; iPad** (iOS 17 – iOS 26+) | **100% Untethered On-Device** GPS simulation — no Mac or PC required after 1-time pairing. Tap-to-teleport, realistic route engine, GPX import, D-pad/joystick, AU live fuel overlay | [GeoPort iOS](https://geoport.me/ios.html) · [4-Step Setup Guide](https://geoport.me/guide.html) |
+| Repository | Platform | Description |
+| :--- | :--- | :--- |
+| [**`geoport-desktop`**](https://github.com/GeoPortApp/geoport-desktop) | macOS · Windows · Linux | Open-source desktop location simulation suite supporting USB & Wi-Fi CoreDevice tunnels for iOS 17 – iOS 26+. |
+| [**`geoport-ios`**](https://github.com/GeoPortApp/geoport-ios) | iPhone · iPad | Standalone native iOS app with an on-device Rust `CoreDevice` engine — 100% untethered after initial pairing. |
 
 ---
 
-### Links &amp; Support
-
-- **Official Website:** [https://geoport.me](https://geoport.me)
-- **Standalone iOS Portal &amp; SideStore Source:** [https://geoport.me/ios.html](https://geoport.me/ios.html) (`https://geoport.me/source.json`)
-- **Setup &amp; Pairing Guide:** [https://geoport.me/guide.html](https://geoport.me/guide.html)
-- **Community Discord:** [discord.gg/genRca55Nb](https://discord.gg/genRca55Nb)
-- **Support Email:** [support@geoport.me](mailto:support@geoport.me)
+<div align="center">
+<sub><a href="https://geoport.me">geoport.me</a> · <a href="https://geoport.me/ios.html">GeoPort for iOS</a> · <a href="mailto:support@geoport.me">support@geoport.me</a></sub>
+</div>
